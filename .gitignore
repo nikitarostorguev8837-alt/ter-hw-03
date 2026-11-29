@@ -1,0 +1,12 @@
+**/.terraform/*
+.terraform*
+
+!.terraformrc
+!.terraform.lock.hcl
+
+*.tfstate
+*.tfstate.*
+*.tfplan
+
+personal.auto.tfvars
+crash.log

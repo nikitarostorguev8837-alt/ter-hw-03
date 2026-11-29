@@ -1,0 +1,7 @@
+%{ for group_name, hosts in groups ~}
+[${group_name}]
+%{ for host in hosts ~}
+${host.name} ansible_host=${host.network_interface[0].nat_ip_address} fqdn=${host.fqdn}
+%{ endfor ~}
+
+%{ endfor ~}
